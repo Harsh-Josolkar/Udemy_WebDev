@@ -1,0 +1,76 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html{
+    height: 100%;
+    font-family: "Noto Sans", sans-serif;
+}
+
+main{
+    background: linear-gradient(135deg, rgb(218, 218, 16), rgb(12, 195, 12));
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+article{
+    max-width: 450px;
+    background-color: rgba(255, 255, 255, 0.491);
+    border-radius: 15px;
+    text-align: center;
+    padding: 2rem;
+}
+
+/* article #img, h1, p, form{
+    margin-bottom: 10px;
+} */
+
+.img{
+    width: 150px;
+    object-fit: contain;
+    margin-bottom: 5rem;
+}
+
+h1 {
+    font-size: xx-large;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+p {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+}
+
+#email{
+    padding: 0.5rem;
+    border: none;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+}
+
+button{
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(8, 173, 8);
+    color: aliceblue;
+}
+
+button:hover{
+    background-color: #38d907;
+    cursor: pointer;
+    /* box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2); */
+    transition: background-color 0.3s ease-in;
+}
